@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Md Masud Azhar, Bengaluru-based computer science graduate. Explore software projects, a live trading simulator demo, and his path from healthcare operations to engineering.">
+<meta property="og:title" content="Md Masud Azhar — Developer Portfolio">
+<meta property="og:description" content="Selected web, backend, and applied NLP projects from a computer science graduate based in Bengaluru, India.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#151b16">
+<title>Md Masud Azhar — Developer Portfolio</title>
+<style>
+:root{--paper:#f4f4ee;--ink:#172219;--sub:#4a564d;--green:#234c35;--line:#d4d8cd;--lime:#e0ef98;--dark:#15241a;--white:#fff;--gutter:clamp(1.1rem,5vw,5rem);font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--paper)}
+*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0}a{color:inherit;text-underline-offset:.2em}a:focus-visible{outline:3px solid #49815a;outline-offset:4px}img,svg{display:block;max-width:100%}.skip{position:absolute;left:.75rem;top:.5rem;transform:translateY(-200%);padding:.8rem;background:var(--white);z-index:4}.skip:focus{transform:none}.wrap{max-width:1260px;margin:auto;padding-inline:var(--gutter)}
+header{border-bottom:1px solid var(--line)}.header{min-height:4.5rem;display:flex;align-items:center;justify-content:space-between;gap:.8rem}.brand{font-weight:760;text-decoration:none;display:flex;gap:.65rem;align-items:center}.mark{background:var(--dark);color:var(--lime);display:grid;place-items:center;width:2.15rem;height:2.15rem;border-radius:.45rem;font:700 .8rem ui-monospace,monospace}nav{display:flex;flex-wrap:wrap;gap:clamp(.75rem,3vw,2.2rem)}nav a{color:var(--sub);font-size:.9rem;text-decoration:none;font-weight:650}nav a:hover{text-decoration:underline}
+h1,h2,h3,p{margin-top:0}.hero{display:grid;grid-template-columns:1.45fr .55fr;column-gap:2rem;padding-block:clamp(3rem,9vw,8rem) clamp(2.8rem,7vw,6.1rem);align-items:end}.eyebrow{font-size:.82rem;letter-spacing:.13em;font-weight:760;text-transform:uppercase;color:var(--green);margin-bottom:1rem}.hero h1{font-size:clamp(4.2rem,11vw,9.1rem);line-height:.85;letter-spacing:-.092em;margin:0 0 1.4rem;font-weight:790}.hero h1 span{color:var(--green)}.hero .lede{font-size:clamp(1.25rem,2.5vw,1.72rem);line-height:1.27;letter-spacing:-.036em;max-width:34rem;color:var(--ink);margin-bottom:0}.hero aside{align-self:end;border-left:1px solid var(--line);padding-left:1.25rem;margin-bottom:.2rem}.hero aside p{color:var(--sub);line-height:1.65;max-width:22rem}.buttons{display:flex;flex-wrap:wrap;gap:.65rem}.button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border:1px solid var(--green);padding:.6rem .87rem;text-decoration:none;border-radius:.45rem;font-size:.88rem;font-weight:720;white-space:nowrap}.button.primary{background:var(--green);color:var(--white)}.button:hover{box-shadow:0 0 0 2px currentColor inset}
+.work{border-top:1px solid var(--line);padding-block:2.8rem 4.6rem}.section-head{display:flex;align-items:end;justify-content:space-between;gap:1.4rem;margin-bottom:1.55rem}.section-head h2,.experience h2,.contact h2{font-size:clamp(2.6rem,6vw,4.9rem);letter-spacing:-.075em;line-height:.95;margin-bottom:0}.section-head>p{color:var(--sub);margin-bottom:.05rem;max-width:20rem;line-height:1.55}
+.feature{border-radius:1rem;background:var(--dark);color:#f4f9ee;display:grid;grid-template-columns:1fr 1fr;overflow:hidden}.feature-copy{padding:clamp(1.25rem,4.3vw,3.2rem);align-self:center}.feature .eyebrow{color:var(--lime)}.feature h3{font-size:clamp(2.3rem,5vw,4.2rem);line-height:.94;letter-spacing:-.072em;margin-bottom:1rem}.feature p:not(.eyebrow){color:#dbe6d7;line-height:1.6;max-width:35rem}.feature .button{color:#f4f9ee;border-color:#b2c6b1}.feature .primary{background:var(--lime);color:#1b291d;border-color:var(--lime)}
+.chart{display:grid;align-content:center;background:#1a2d21;padding:clamp(1rem,4vw,2.45rem);margin:0;min-width:0}.chart-inner{border:1px solid #4f6c55;border-radius:.75rem;background:#17251b;padding:1rem}.chart-top{color:#c6d7c5;display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:.6rem;font:.75rem ui-monospace,monospace;text-transform:uppercase;letter-spacing:.04em}.chart-top strong{color:var(--lime)}.chart svg{width:100%;height:auto}.chart figcaption{color:#d0ddcd;font-size:.78rem;margin-top:.65rem}.cards{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem}.project{border:1px solid var(--line);border-radius:.8rem;padding:clamp(1.15rem,4vw,2.1rem);background:#fafbf5}.project h3{font-size:clamp(1.55rem,3.6vw,2.45rem);letter-spacing:-.06em;line-height:1; margin-bottom:.8rem}.project .description{line-height:1.6;color:var(--sub)}.chips{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none;padding:0;margin:1rem 0}.chips li{font-size:.82rem;font-weight:630;border:1px solid var(--line);background:#eff2e9;padding:.34rem .56rem;border-radius:.33rem;color:var(--green)}
+details{border-top:1px solid var(--line);padding-top:.85rem;margin-top:1.15rem}summary{font-weight:740;cursor:pointer;padding:.2rem 0;min-height:2rem}details p{margin:.58rem 0 0;line-height:1.55;color:var(--sub)}
+.experience{border-top:1px solid var(--line);padding-block:3.2rem 4.5rem;display:grid;grid-template-columns:.85fr 1.15fr;gap:2rem}.experience .items{list-style:none;padding:0;margin:0}.experience li{border-top:1px solid var(--line);padding:1rem 0}.experience li:last-child{border-bottom:1px solid var(--line)}.experience h3{font-size:1.24rem;margin:0 0 .35rem}.experience .meta{font-size:.87rem;font-weight:690;color:var(--green);margin-bottom:.45rem}.experience p:not(.eyebrow,.meta){color:var(--sub);line-height:1.55;margin-bottom:0}
+footer{background:#e5eadd;border-top:1px solid var(--line)}.contact{display:flex;align-items:end;justify-content:space-between;gap:1.4rem;padding-block:3.5rem}.contact p:not(.eyebrow){margin:1rem 0 0;line-height:1.55;color:var(--sub);max-width:37rem}.footnote{padding-block:1rem 1.5rem;border-top:1px solid var(--line);color:var(--sub);font-size:.88rem;margin:0}
+@media(max-width:760px){.hero,.feature,.experience{grid-template-columns:1fr;gap:1.45rem}.hero aside{border-left:0;padding-left:0}.section-head,.contact{align-items:start;flex-direction:column}.section-head{gap:.65rem}.chart{padding-top:1.3rem}.cards{gap:.75rem}.header{flex-wrap:wrap;padding-block:.65rem}}
+@media(max-width:515px){.cards{grid-template-columns:1fr}.brand{gap:.4rem}.header nav{gap:.65rem}.header nav a{font-size:.84rem}.hero h1{font-size:clamp(3.5rem,15vw,5.1rem)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header id="top"><div class="wrap header">
+<a class="brand" href="#top"><span class="mark" aria-hidden="true">MA</span> Md Masud Azhar</a>
+<nav aria-label="Main navigation"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main id="content" class="wrap">
+<section class="hero" aria-labelledby="name">
+<div><p class="eyebrow">Developer portfolio / Bengaluru, India</p><h1 id="name">Md Masud<br><span>Azhar.</span></h1><p class="lede">Computer science graduate building web apps, APIs, and tools that turn complex workflows into clear next steps.</p></div>
+<aside><p>I bring a customer-support perspective to software: understand the problem, make it reproducible, and follow it through to resolution.</p><div class="buttons"><a class="button primary" href="#work">View projects</a><a class="button" href="https://www.linkedin.com/in/masudazhar1/">LinkedIn</a></div></aside>
+</section>
+<section id="work" class="work" aria-labelledby="work-title">
+<div class="section-head"><div><p class="eyebrow">Selected work</p><h2 id="work-title">Projects</h2></div><p>Three projects spanning client-side engineering, case-management software, and applied NLP.</p></div>
+<article class="feature">
+<div class="feature-copy"><p class="eyebrow">Featured project / Live demo</p><h3>Market Replay Lab</h3><p>An AI-assisted portfolio project for comparing simulated trading strategies. Replay one session at a time, adjust trading costs, and see how the strategy compares with buy-and-hold.</p><p>A signal at the close can fill only at the next session’s open. The simulator uses no broker account and places no live trades.</p><div class="buttons"><a class="button primary" href="https://masud2119.github.io/Myrepo/">Try the live demo</a><a class="button" href="https://github.com/masud2119/Myrepo">View source</a></div></div>
+<figure class="chart"><div class="chart-inner"><div class="chart-top"><span>Portfolio equity</span><strong>Simulation</strong></div>
+<svg viewBox="0 0 540 222" aria-hidden="true">
+<path d="M18 23H524M18 68H524M18 113H524M18 158H524M18 203H524" stroke="#4c6752" opacity=".6"/>
+<path d="M18 191L52 175L83 177L118 158L148 148L182 160L214 132L246 125L279 139L315 103L352 111L384 83L416 95L450 73L485 71L524 58L524 203H18Z" fill="#b6e07d" opacity=".12"/>
+<path d="M18 193L52 185L83 181L118 164L148 152L182 168L214 161L246 149L279 135L315 140L352 120L384 114L416 120L450 108L485 98L524 100" fill="none" stroke="#e7b77c" stroke-width="3" stroke-dasharray="6 6"/>
+<path d="M18 191L52 175L83 177L118 158L148 148L182 160L214 132L246 125L279 139L315 103L352 111L384 83L416 95L450 73L485 71L524 58" fill="none" stroke="#dcee95" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="524" cy="58" r="6" fill="#dcee95"/>
+</svg></div><figcaption>Illustrative chart. The live demo calculates its own results.</figcaption></figure>
+</article>
+<div class="cards">
+<article class="project"><p class="eyebrow">Full-stack project</p><h3>Healthcare Case Tracker</h3><p class="description">A case-management prototype for tracking open cases, follow-ups, and escalations in a single view.</p><ul class="chips" aria-label="Technologies"><li>React</li><li>Django</li><li>MySQL</li><li>Postman</li></ul><details><summary>How it works</summary><p>A React dashboard reads from Django REST endpoints backed by a relational data model. Postman requests and SQL queries check API responses and data consistency. This is a portfolio project, not a Conduent product.</p></details></article>
+<article class="project"><p class="eyebrow">Applied NLP project</p><h3>Legal Document Analyzer</h3><p class="description">A document-processing prototype that turns unstructured legal text into structured clause and risk information.</p><ul class="chips" aria-label="Technologies"><li>Python</li><li>Flask</li><li>Legal-BERT</li><li>spaCy</li></ul><details><summary>How it works</summary><p>The NLP pipeline processes document text and serves structured output as JSON through a Flask API. Sample outputs were checked against expectations; logs helped investigate processing failures.</p></details></article>
+</div>
+</section>
+<section id="experience" class="experience" aria-labelledby="experience-title">
+<div><p class="eyebrow">Background</p><h2 id="experience-title">Experience</h2></div>
+<ol class="items"><li><h3>Healthcare Operations Specialist</h3><p class="meta">Conduent Business Services India LLP · Jul 2026–present</p><p>Own escalated healthcare cases, coordinate follow-ups with providers and pharmacies, and keep clear CRM records through resolution.</p></li><li><h3>Software Development Intern</h3><p class="meta">Ardent Computech · 2023</p><p>Worked on a Django blood bank system, using Python and a relational database to manage application data.</p></li><li><h3>B.Tech, Computer Science &amp; Engineering</h3><p class="meta">Sister Nivedita University · 2025</p></li></ol>
+</section>
+</main>
+<footer id="contact"><div class="wrap"><section class="contact" aria-labelledby="contact-title"><div><p class="eyebrow">Get in touch</p><h2 id="contact-title">Contact</h2><p>Open to early-career software engineering, QA, and technical support roles in Bengaluru or remote from India.</p></div><div class="buttons"><a class="button primary" href="https://www.linkedin.com/in/masudazhar1/">Message on LinkedIn</a><a class="button" href="https://github.com/masud2119">GitHub profile</a></div></section><p class="footnote">Md Masud Azhar · Developer portfolio</p></div></footer>
+</body>
+</html>
